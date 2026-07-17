@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+table{
+    margin-top:10px;
+    border-collapse:collapse;
+}
+
+td{
+    width:60px;
+    height:50px;
+    text-align:center;
+    cursor:pointer;
+    font-size:20px;
+}
+
+td:hover{
+    background:#eeeeee;
+}
+
+#display{
+    height:45px;
+    font-size:22px;
+    margin-bottom:10px;
+}
